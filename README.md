@@ -11,7 +11,7 @@ Run:
 ```sh
 python agent.py scan
 python agent.py report
-python agent.py close 1
+python agent.py close --id 1
 python -m unittest -v
 ```
 
